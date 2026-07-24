@@ -1,5 +1,7 @@
 # 3D导演台
 
+[简体中文](README.md) | [English](README.en.md)
+
 一个基于 React、Vite、Three.js 和 React Three Fiber 的 3D 分镜导演台。它适用于轻量级预演、镜头规划和场景摆位，支持在浏览器里搭建角色、机位、场景和全景背景，并快速记录镜头与截图结果。
 
 ## 功能概览
