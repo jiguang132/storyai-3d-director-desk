@@ -126,6 +126,16 @@ npm test
 - 当前版本保留内置角色能力，并支持通过界面导入本地模型与全景图。
 - 若你基于本项目继续发布，请自行确认新增模型、贴图和场景素材的分发许可。
 
+## 配套免费在线工具与 AI 视频工作流（JGuang）
+
+做完 3D 分镜预演或规划好镜头后，可以直接配合以下免费零登录工具与 AI 视频工作流（由本项目作者 [JGuang](https://jiguang132.com) 维护）：
+
+- **[视频画幅比例与 16:9 转 9:16 裁切计算器 + FFmpeg 命令](https://jiguang132.com/tools/video-aspect-ratio-cropper)** — 预览横竖屏裁切框、画面损失率与焦点坐标，一键生成 FFmpeg 裁剪/模糊补边命令
+- **[TikTok / Reels / 抖音 9:16 安全区检测器](https://jiguang132.com/tools/tiktok-safe-zone-checker)** — 预览 2026 平台按钮与字幕遮挡区，避免导出后卖点文案被挡住
+- **[AI 视频复刻与配音成本计算器](https://jiguang132.com/tools/ai-video-cost-calculator)** & **[2026 AI UGC 视频成本基准数据集（含 CSV）](https://jiguang132.com/research/2026-ai-ugc-video-cost-benchmark)** — 透明测算 $0.005/积分 按量费用
+- **[视频转白模参考（Video-to-Clay Previs）](https://jiguang132.com/remake/clay)** & **[50 套可编程视频模板](https://jiguang132.com/templates/video)**
+- **Claude Code / Cursor / Codex 免费只读 MCP（零鉴权）**：`claude mcp add --transport http jguang https://jiguang132.com/mcp`（检索 35,540 个开源 SVG 图标、7,654 个品牌与 AI LOGO、22 个 UI 组件库，详见 [使用指南](https://jiguang132.com/for/claude-code)）
+
 ## License
 
 MIT
